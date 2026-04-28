@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="app">
+
+
+    <div class="header">
+      <h1>SKYVAULT</h1>
+      <p>Live Weather Intelligence</p>
+    </div>
+
+    <div class="search-wrap">
+      <input type="text" id="cityInput" placeholder="Enter city name…" autocomplete="off"/>
+      <button id="searchBtn">Search</button>
+    </div>
+
+
+    <div class="loading" id="loading">
+      <span class="spinner"></span> Fetching weather…
+    </div>
+
+    <div class="error-box" id="errorBox">
+      <div class="error-icon">⚠️</div>
+      <span id="errorMsg">City not found. Please try again.</span>
+    </div>
+
+    <div class="card" id="weatherCard">
+
+      <div class="city-row">
+        <div>
+          <div class="city-name" id="cityName">—</div>
+          <div class="city-country" id="cityCountry">—</div>
+        </div>
+        <div class="date-pill" id="dateStr">—</div>
+      </div>
+
+      <div class="temp-row">
+        <div class="weather-icon" id="weatherIcon">🌤️</div>
+        <div class="temp-big" id="tempVal">—</div>
+        <div class="temp-unit">°C</div>
+      </div>
+
+      <div class="condition-text" id="condText">—</div>
+
+      <div class="divider"></div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-icon">💧</div>
+          <div class="stat-val" id="humidity">—</div>
+          <div class="stat-lbl">Humidity</div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon">💨</div>
+          <div class="stat-val" id="wind">—</div>
+          <div class="stat-lbl">Wind km/h</div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon">👁️</div>
+          <div class="stat-val" id="visibility">—</div>
+          <div class="stat-lbl">Visibility</div>
+        </div>
+      </div>
+
+      <div class="feels-banner">
+        <span class="feels-lbl">Feels like</span>
+        <span class="feels-val" id="feelsLike">—°C</span>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
